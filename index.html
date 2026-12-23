@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sharanagouda S Patil | Linux & Python Portfolio</title>
+<style>
+:root{--bg:#071321;--panel:#102638;--teal:#12d6b0;--blue:#4ca6ff;--text:#edf7ff;--muted:#b5c8d8}
+*{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+header{min-height:520px;padding:70px 8%;display:flex;align-items:center;background:radial-gradient(circle at 80% 30%,#126b76 0,transparent 27%),radial-gradient(circle at 15% 80%,#173d72 0,transparent 35%),linear-gradient(135deg,#06101e,#0c2b3d 55%,#071321);position:relative;overflow:hidden}
+header:after{content:"";position:absolute;width:420px;height:280px;right:8%;top:105px;border:3px solid #42f5d0;border-radius:20px;transform:perspective(700px) rotateY(-18deg) rotateX(7deg);box-shadow:0 0 35px #12d6b077,inset 0 0 30px #12d6b044;background:linear-gradient(145deg,#14384b,#071321)}
+header:before{content:"$ sudo apt update   $ ls -la   $ python3 main.py";white-space:pre;position:absolute;right:9%;top:185px;width:380px;height:110px;z-index:1;color:#66f6d2;font:15px monospace;line-height:2.1;transform:perspective(700px) rotateY(-18deg) rotateX(7deg)}
+.hero{position:relative;z-index:2;max-width:650px}.eyebrow{color:var(--teal);font-weight:bold;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(2.4rem,5vw,4.6rem);line-height:1.08;margin:16px 0}.hero p{font-size:1.15rem;color:var(--muted)}.pill{display:inline-block;border:1px solid #39d9bd;border-radius:30px;padding:8px 15px;margin:8px 8px 0 0;color:#c9fff4}
+nav{position:sticky;top:0;z-index:5;background:#081a2aee;backdrop-filter:blur(10px);padding:12px 6%;display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid #1a4355}nav a{color:#d8f8f2;text-decoration:none;font-size:.93rem}nav a:hover{color:var(--teal)}
+main{max-width:1120px;margin:auto;padding:35px 22px 70px}section{padding:45px 0;scroll-margin-top:70px}.section-tag{color:var(--teal);font-weight:bold;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}h2{font-size:2rem;margin:5px 0 12px}h3{color:#8eeedc;margin-top:0}.intro{color:var(--muted);max-width:850px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card{background:linear-gradient(145deg,#102b40,#0b1d2e);border:1px solid #1c5060;border-radius:16px;padding:22px;box-shadow:0 10px 25px #0003}.card p,.card li{color:var(--muted)}.card strong{color:#eafffb}.number{font-size:1.5rem;color:var(--teal);font-weight:bold}
+table{width:100%;border-collapse:collapse;background:#0c2031;border-radius:12px;overflow:hidden;margin:18px 0;font-size:.94rem}th{background:#087e78;color:white;text-align:left}th,td{padding:12px;border:1px solid #285061;vertical-align:top}td{color:#d5e6f0}code{color:#80f0ce;background:#061522;padding:2px 5px;border-radius:4px}
+pre{background:#04101b;border:1px solid #235365;padding:16px;border-radius:10px;overflow:auto;color:#9af5d8}
+footer{text-align:center;padding:28px;background:#04101b;color:#9cb3c5;border-top:1px solid #1b4052}
+@media(max-width:700px){header{min-height:470px;padding:55px 7%}header:after,header:before{opacity:.18;right:-100px}nav{gap:12px}table{font-size:.82rem}th,td{padding:8px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="hero">
+  <div class="eyebrow">Academic Learning Portfolio</div>
+  <h1>Linux &amp; Python<br>Exploration</h1>
+  <p>A learning record of command-line skills, operating-system concepts, programming fundamentals and practical problem solving.</p>
+ </div>
+</header>
+<nav>
+ <a href="#profile">Profile</a><a href="#outcomes">Course Outcomes</a><a href="#linux">Linux Commands</a><a href="#concepts">Python Concepts</a><a href="#practice">Practical Work</a><a href="#reflection">Reflection</a>
+</nav>
+<main>
+<section id="profile">
+ <div class="section-tag">01 / Student profile</div><h2>About This Portfolio</h2>
+ <p class="intro">This portfolio presents the concepts and practical skills developed while learning Linux and Python. It brings together course outcomes, terminal commands, programming examples and reflections on how these tools support engineering and computing work.</p>
+ <div class="grid">
+  <div class="card"><h3>Student</h3><p><strong>Sharanagouda S Patil</strong></p></div>
+  <div class="card"><h3>Roll Number</h3><p><strong>715</strong></p></div>
+  <div class="card"><h3>USN</h3><p><strong>01FE26BEC507</strong></p></div>
+  <div class="card"><h3>Subject Area</h3><p><strong>Linux and Python Fundamentals</strong></p></div>
+ </div>
+</section>
+<section id="outcomes">
+ <div class="section-tag">02 / Learning goals</div><h2>Course Outcomes</h2>
+ <p class="intro">The following outcomes describe the knowledge and abilities developed through the course. They should be checked against the official course lesson plan before final submission.</p>
+ <div class="grid">
+  <article class="card"><div class="number">CO1</div><h3>Understand the Linux Environment</h3><p>Explain the purpose of an operating system and describe the Linux environment, its distributions, shell, terminal and directory structure. Identify the roles of the kernel, shell and file system in enabling users to interact with a computer.</p></article>
+  <article class="card"><div class="number">CO2</div><h3>Navigate and Manage Files</h3><p>Use command-line instructions to move through directories, inspect files and folders, create and remove directories, and copy, rename or delete files. Apply absolute and relative paths to locate resources efficiently.</p></article>
+  <article class="card"><div class="number">CO3</div><h3>Apply Linux System Commands</h3><p>Use commands to view user and system information, inspect running processes, understand file ownership and permissions, and obtain help from manuals and command options. Recognise when administrator privileges are required.</p></article>
+  <article class="card"><div class="number">CO4</div><h3>Work with the Python Language</h3><p>Describe Python syntax and write small programs using variables, data types, operators, input and output statements. Apply correct indentation and meaningful identifiers to create readable and maintainable code.</p></article>
+  <article class="card"><div class="number">CO5</div><h3>Use Control Structures and Collections</h3><p>Develop program logic using conditional statements and loops. Store and process related information using strings, lists, tuples, sets and dictionaries, selecting a suitable structure for a given task.</p></article>
+  <article class="card"><div class="number">CO6</div><h3>Build and Test Small Programs</h3><p>Break a problem into manageable steps, create reusable functions, test programs with different inputs, identify common errors and improve solutions. Connect Linux command-line skills with Python program execution.</p></article>
+ </div>
+</section>
+<section id="linux">
+ <div class="section-tag">03 / Command-line skills</div><h2>Linux Commands and Their Uses</h2>
+ <p class="intro">Linux commands are typed into a shell to perform tasks such as navigating folders, managing files, checking system details and controlling processes. Examples below use a sample workspace.</p>
+ <h3>Navigation and directories</h3>
+ <table><tr><th>Command</th><th>Purpose</th><th>Example</th></tr>
+ <tr><td><code>pwd</code></td><td>Prints the current working directory.</td><td><code>pwd</code></td></tr>
+ <tr><td><code>ls</code></td><td>Lists files and folders in the current location.</td><td><code>ls</code></td></tr>
+ <tr><td><code>ls -lh</code></td><td>Shows a detailed listing with readable file sizes.</td><td><code>ls -lh</code></td></tr>
+ <tr><td><code>ls -A</code></td><td>Includes hidden entries except dot and dot-dot.</td><td><code>ls -A</code></td></tr>
+ <tr><td><code>cd</code></td><td>Changes the current directory.</td><td><code>cd Documents</code></td></tr>
+ <tr><td><code>mkdir</code></td><td>Creates a new directory.</td><td><code>mkdir linux_lab</code></td></tr>
+ <tr><td><code>rmdir</code></td><td>Removes an empty directory.</td><td><code>rmdir old_notes</code></td></tr></table>
+ <h3>Files and viewing content</h3>
+ <table><tr><th>Command</th><th>Purpose</th><th>Example</th></tr>
+ <tr><td><code>touch</code></td><td>Creates an empty file or updates its timestamp.</td><td><code>touch practice.txt</code></td></tr>
+ <tr><td><code>cp</code></td><td>Copies a file to another location.</td><td><code>cp notes.txt backup.txt</code></td></tr>
+ <tr><td><code>cp -r</code></td><td>Copies a directory and its contents.</td><td><code>cp -r lab lab_copy</code></td></tr>
+ <tr><td><code>mv</code></td><td>Moves or renames a file or directory.</td><td><code>mv draft.txt final.txt</code></td></tr>
+ <tr><td><code>rm</code></td><td>Removes a file. Check the path carefully before using it.</td><td><code>rm temporary.txt</code></td></tr>
+ <tr><td><code>cat</code></td><td>Prints a file's contents in the terminal.</td><td><code>cat overview.txt</code></td></tr>
+ <tr><td><code>less</code></td><td>Opens long text for page-by-page viewing.</td><td><code>less handbook.txt</code></td></tr>
+ <tr><td><code>head</code> / <code>tail</code></td><td>Displays the beginning or end of a file.</td><td><code>head -n 8 log.txt</code></td></tr></table>
+ <h3>System information and help</h3>
+ <table><tr><th>Command</th><th>Purpose</th><th>Example</th></tr>
+ <tr><td><code>whoami</code></td><td>Displays the current username.</td><td><code>whoami</code></td></tr>
+ <tr><td><code>id</code></td><td>Shows user and group identity information.</td><td><code>id</code></td></tr>
+ <tr><td><code>hostname</code></td><td>Displays the computer's host name.</td><td><code>hostname</code></td></tr>
+ <tr><td><code>uname -a</code></td><td>Shows kernel and system information.</td><td><code>uname -a</code></td></tr>
+ <tr><td><code>man</code></td><td>Opens the manual page for a command.</td><td><code>man ls</code></td></tr>
+ <tr><td><code>command --help</code></td><td>Displays a command's available options.</td><td><code>cp --help</code></td></tr>
+ <tr><td><code>date</code></td><td>Displays the system date and time.</td><td><code>date</code></td></tr></table>
+ <h3>Permissions and processes</h3>
+ <table><tr><th>Command</th><th>Purpose</th><th>Example</th></tr>
+ <tr><td><code>chmod</code></td><td>Changes file or directory permissions.</td><td><code>chmod u+x run.sh</code></td></tr>
+ <tr><td><code>chown</code></td><td>Changes ownership when permitted.</td><td><code>sudo chown user file.txt</code></td></tr>
+ <tr><td><code>ps</code></td><td>Displays process information.</td><td><code>ps</code></td></tr>
+ <tr><td><code>top</code></td><td>Shows a live overview of system processes.</td><td><code>top</code></td></tr>
+ <tr><td><code>echo</code></td><td>Prints text or a variable's value.</td><td><code>echo $HOME</code></td></tr>
+ <tr><td><code>clear</code></td><td>Clears the terminal display.</td><td><code>clear</code></td></tr></table>
+ <div class="card"><h3>Useful Linux ideas</h3><p><strong>Absolute path:</strong> starts from the root directory, for example <code>/home/student/projects</code>.</p><p><strong>Relative path:</strong> is interpreted from the current directory, for example <code>projects/week1</code>.</p><p><strong>Wildcards:</strong> <code>*</code> can match a sequence of characters, while <code>?</code> matches one character. Use patterns carefully when working with files.</p></div>
+</section>
+<section id="concepts">
+ <div class="section-tag">04 / Programming foundations</div><h2>Python Concepts</h2>
+ <p class="intro">Python is a high-level programming language known for readable syntax. These topics form a foundation for writing scripts, solving problems and automating tasks.</p>
+ <div class="grid">
+  <article class="card"><h3>Variables and data types</h3><p>Variables give names to values. Common types include integers, floating-point numbers, strings and Boolean values.</p><pre>student = "Sharanagouda"
+roll_no = 715
+active = True
+print(student, roll_no)</pre></article>
+  <article class="card"><h3>Input and output</h3><p><code>input()</code> reads text entered by a user, while <code>print()</code> displays information. Convert input when a numeric value is needed.</p><pre>name = input("Enter name: ")
+year = int(input("Enter year: "))
+print("Welcome", name)</pre></article>
+  <article class="card"><h3>Operators</h3><p>Arithmetic operators perform calculations. Comparison operators test relationships, and logical operators combine conditions.</p><pre>a = 12
+b = 5
+print(a + b)
+print(a % b)
+print(a > b)</pre></article>
+  <article class="card"><h3>Conditional statements</h3><p><code>if</code>, <code>elif</code> and <code>else</code> allow a program to choose an action based on a condition.</p><pre>marks = 72
+if marks >= 50:
+    print("Pass")
+else:
+    print("Try again")</pre></article>
+  <article class="card"><h3>Loops</h3><p>A <code>for</code> loop iterates over a sequence. A <code>while</code> loop repeats while its condition remains true.</p><pre>for number in range(1, 4):
+    print(number)</pre></article>
+  <article class="card"><h3>Functions</h3><p>Functions group reusable instructions. Parameters provide input and <code>return</code> sends a result back to the caller.</p><pre>def square(value):
+    return value * value
+
+print(square(6))</pre></article>
+  <article class="card"><h3>Collections</h3><p>Lists are ordered and changeable; tuples are ordered and fixed; sets store unique values; dictionaries store key-value pairs.</p><pre>subjects = ["Linux", "Python"]
+student = {"name": "Sharanagouda",
+           "roll": 715}
+print(subjects[0])
+print(student["name"])</pre></article>
+  <article class="card"><h3>Strings and files</h3><p>Strings support operations such as slicing and case conversion. File handling allows programs to read and write stored information.</p><pre>message = "Linux and Python"
+print(message.upper())
+
+with open("note.txt", "w") as f:
+    f.write("Practice daily")</pre></article>
+ </div>
+</section>
+<section id="practice">
+ <div class="section-tag">05 / Applying knowledge</div><h2>Practical Activities</h2>
+ <div class="grid">
+  <div class="card"><h3>Linux workspace setup</h3><p>Create a project directory, add subfolders for notes and programs, and use listing commands to check the structure.</p><pre>mkdir -p portfolio/python
+mkdir -p portfolio/linux
+pwd
+ls -R portfolio</pre></div>
+  <div class="card"><h3>Python calculation</h3><p>Write a small program that accepts two numbers and displays their sum and product.</p><pre>a = float(input("First number: "))
+b = float(input("Second number: "))
+print("Sum:", a + b)
+print("Product:", a * b)</pre></div>
+  <div class="card"><h3>Run a Python file in Linux</h3><p>Save a program with a <code>.py</code> extension and run it from the terminal using the Python interpreter.</p><pre>python3 hello.py</pre></div>
+ </div>
+</section>
+<section id="reflection">
+ <div class="section-tag">06 / Learning reflection</div><h2>What I Have Learned</h2>
+ <p class="intro">Learning Linux has helped me become more comfortable with the command line, directory structures and basic system operations. Practising commands has shown me how tasks can be completed efficiently by giving clear instructions to the shell.</p>
+ <p class="intro">Learning Python has introduced me to logical thinking and structured problem solving. By using variables, conditions, loops, functions and collections, I can turn a problem into a sequence of instructions and test the result. Combining Python with Linux also helps me understand how programs are organised and executed in a computing environment.</p>
+ <div class="card"><h3>Future learning goals</h3><ul><li>Practise more Linux commands and shell workflows.</li><li>Write Python programs that solve everyday engineering problems.</li><li>Improve debugging, code readability and documentation.</li><li>Explore scripting and automation in a Linux environment.</li></ul></div>
+</section>
+</main>
+<footer>Linux &amp; Python Learning Portfolio · Sharanagouda S Patil · Roll No. 715</footer>
+</body>
+</html>
